@@ -1,0 +1,1 @@
+A detailed guide on Phase 1 of the project
