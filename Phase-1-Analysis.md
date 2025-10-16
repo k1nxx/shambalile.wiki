@@ -24,7 +24,14 @@ A deep dive into the sensor variability has led me to skip on a PPFD sensor and 
 
 ## Sensors
 
-Two different sensors `BH1750` and `AS7341` will be used for Phase 1 of the project
+Two different sensors `BH1750` and `AS7341` will be used for Phase 1 of the project.
+
+Estimated cost is about
+                        BH1750 | 100 T = 1 $ | [link](https://roboeq.ir/products/detail/0511008/%D9%85%D8%A7%DA%98%D9%88%D9%84-%D8%B3%D9%86%D8%B3%D9%88%D8%B1-%D8%AA%D8%B4%D8%AE%DB%8C%D8%B5-%D8%B4%D8%AF%D8%AA-%D9%86%D9%88%D8%B1-BH1750-%D9%85%D8%AF%D9%84-GY-302/)
+
+                        BH1750 | 860 T = 8.6 $ | [link](https://lionelectronic.ir/products/4385-AS7341-DLGT)
+
+A sum of ~$10
 
 # Thanks
 [Source of most, if-not all the current research please support him](https://www.youtube.com/@humblegrowth)
