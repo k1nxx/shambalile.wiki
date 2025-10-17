@@ -23,4 +23,7 @@ This figure though can plateaus beyond a specific number and can decline with th
 ## Air quality
 
 Ozone and fine particular matter (PM2.5) can reduce photosynthesis efficiency, combined with other factors such as a drought they can be heavily detrimental.
- 
+
+Humidity and CO₂ regulate stomatal conductance, influencing how plants balance carbon uptake and water loss.
+
+Air circulation also affects temperature uniformity and pathogen spread in greenhouses.
